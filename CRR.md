@@ -20,7 +20,7 @@ Total Hours Worked
 ### 💡 Why 200,000?
 This figure represents the total number of hours worked annually by 100 full-time employees (40 hours/week × 50 weeks × 100 employees), providing a normalized benchmark for safety tracking.
 
-### 🔢 Example Calculation (SQL):
+###  SQL Query:
 
 SELECT 
     (CAST([Reportable_Incidents] AS FLOAT) * 200000.0) / NULLIF([Total_Hours_Worked], 0) AS Reportable_Rate
@@ -51,15 +51,20 @@ Benchmark EHS performance over time.
 Identify departments or plants needing corrective action.
 
 Align safety efforts with compliance standards (e.g., OSHA).
+
 ---
 
 # 🚨 Thresholds and Alerts
-Level	Reportable Rate	Alert Type
-✅ Good	0 – 1.0	No action needed
-⚠️ Warning	1.1 – 3.0	Review safety programs
-❌ Critical	> 3.0	Immediate EHS investigation
+
+| Level         | Reportable Rate | Alert Type                     |
+|---------------|------------------|--------------------------------|
+| ✅ Good       | 0 – 1.0           | No action needed               |
+| ⚠️ Warning    | 1.1 – 3.0         | Review safety programs         |
+| ❌ Critical   | > 3.0             | Immediate EHS investigation    |
+
 
 Notifications should be sent when the Reportable Rate crosses thresholds or increases consecutively for multiple months.
+
 ---
 
 # 📈 Historical Insights
@@ -68,3 +73,5 @@ Trend Tracking: Monthly trends allow quick identification of spikes that may rel
 Comparative Analysis: Benchmarked against industry averages or internal business units.
 
 Actionable Insights: Used alongside root cause analysis to design safety training and operational improvements.
+
+---
