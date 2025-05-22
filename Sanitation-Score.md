@@ -9,8 +9,6 @@ Higher scores indicate strong sanitation practices, while lower scores highlight
 
 ## 🧮 Calculation (DAX/SQL)
 
-### ✅ If Calculated Internally (Manual Score Based on Checklist):
-
 **Formula:**
 
 Sanitation Score = (Points Scored / Total Possible Points) × 100
